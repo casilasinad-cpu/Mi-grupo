@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unirse al canal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos Generales */
+        body {
+            background-color: #17212b;
+            color: white;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        /* Enlace que envuelve todo para mayor conversión */
+        .click-area {
+            text-decoration: none; /* Quita el subrayado azul feo */
+            color: inherit; /* Mantiene los colores originales */
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            cursor: pointer; /* Manita al pasar el mouse en PC */
+            -webkit-tap-highlight-color: transparent; /* Quita el parpadeo gris al tocar en Android */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 400px;
+            padding: 20px;
+            /* Opcional: efecto visual al presionar toda la tarjeta */
+            transition: transform 0.1s;
+        }
+
+        .click-area:active .container {
+            transform: scale(0.98); /* Pequeño efecto de pulsación */
+        }
+
+        .icon-circle {
+            width: 100px;
+            height: 100px;
+            background-color: #242f3d;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+        }
+
+        .icon-svg {
+            width: 50px;
+            height: 50px;
+            fill: #8e99a4;
+        }
+
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+
+        p {
+            color: #8995a0;
+            font-size: 15px;
+            line-height: 1.4;
+            margin: 0 0 40px 0;
+        }
+
+        .btn-join {
+            background-color: #50a7ea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            width: 100%;
+            padding: 16px;
+            font-size: 16px;
+            font-weight: 500;
+            display: block;
+            box-sizing: border-box;
+        }
+
+        /* Efecto visual solo para el botón */
+        .click-area:active .btn-join {
+            background-color: #4095d6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <a href="https://t.me/+yKCac7tMUkRhNjkx" class="click-area">
+        
+        <div class="container">
+            <div class="icon-circle">
+                <svg class="icon-svg" viewBox="0 0 24 24">
+                    <path d="M19,2L14,6.5V17.5L19,13V2M6.5,5C4.55,5 2.45,5.4 1,6.5V21.16C1,21.41 1.25,21.66 1.5,21.66C1.6,21.66 1.65,21.59 1.75,21.59C3.1,20.94 5.05,20.5 6.5,20.5C8.45,20.5 10.55,20.9 12,22C13.35,21.15 15.3,20.5 17.5,20.5C19.15,20.5 20.75,20.8 22,21.15V6.5C20.5,5.4 18.4,5 16.5,5C14.5,5 12.55,5.4 11,6.5C9.55,5.4 7.5,5 6.5,5Z" />
+                </svg>
+            </div>
+
+            <h1>grupo privado</h1>
+            <p>Una estrategia para salir con números positivos.</p>
+
+            <div class="btn-join">Solicitar unirme al canal</div>
+        </div>
+
+    </a>
+
+</body>
+</html>
